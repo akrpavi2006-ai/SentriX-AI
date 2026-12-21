@@ -176,3 +176,10 @@ D:\SentriX-AI\backend\.venv\Scripts\python.exe -m pytest -v D:\SentriX-AI\backen
 ## Screenshots
 
 *(Capture live screenshots into `screenshots/` once running locally and embed here.)*
+
+## Live Deployment
+
+- Frontend: https://sentrix-ai-frontend.vercel.app/
+- Backend: https://sentrix-ai-backend-0gz4.onrender.com/
+- API Documentation: https://sentrix-ai-backend-0gz4.onrender.com/docs
+- Health Check: https://sentrix-ai-backend-0gz4.onrender.com/health
