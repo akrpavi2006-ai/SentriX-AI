@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+python-dotenv
+prometheus-client
+prometheus-api-client
+psutil
+httpx
+google-genai
+langgraph
+scikit-learn
+numpy
+pandas
+pytest

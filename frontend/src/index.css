@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    background-color: #050a14;
+    color: #e2e8f0;
+    font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  }
+
+  /* Subtle dark scrollbars */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0a1222;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #1c2f50;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #27406b;
+  }
+}
+
+.sentrix-card {
+  background: linear-gradient(180deg, rgba(14, 25, 46, 0.96) 0%, rgba(10, 18, 34, 0.98) 100%);
+  border: 1px solid rgba(39, 64, 107, 0.55);
+  border-radius: 0.75rem;
+}
+
+.table-wrapper {
+  overflow: auto;
+  max-inline-size: 100%;
+  max-block-size: min(480px, 72vh);
+  container-type: inline-size;
+}
+
+.sentrix-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.sentrix-table thead {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 1;
+  background: #0e192e;
+}
+
+.sentrix-table th {
+  text-align: left;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #94a3b8;
+  padding: 0.7rem 0.9rem;
+  border-bottom: 1px solid rgba(39, 64, 107, 0.7);
+  white-space: nowrap;
+}
+
+.sentrix-table td {
+  padding: 0.7rem 0.9rem;
+  border-bottom: 1px solid rgba(28, 47, 80, 0.55);
+  font-size: 0.84rem;
+  color: #e2e8f0;
+  vertical-align: top;
+}
+
+.sentrix-table tbody tr:hover td {
+  background: rgba(34, 211, 238, 0.04);
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+  aside,
+  header,
+  .no-print {
+    display: none !important;
+  }
+  .sentrix-card {
+    background: #ffffff !important;
+    border-color: #cbd5e1 !important;
+    color: #0f172a !important;
+  }
+}
